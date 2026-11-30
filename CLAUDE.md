@@ -35,3 +35,7 @@
 ## 저장소 위치
 
 2026-11-24 dhkim0629-ops/jino-payroll 에서 이 저장소(jinolabor/payroll)로 옮겼다. 앞으로는 이 저장소에만 올린다. 예전 저장소는 구성원 PC 자료 확인 뒤 안내 화면으로 바뀐다.
+
+## 왼쪽 이동 막대
+
+로그인 포장본의 로더 스크립트에 풀린 본문 끝에 `<script src="/jino-nav.js">` 를 넣는 부분이 있다(TEAM JINO 다른 프로그램으로 가는 왼쪽 막대, 파일은 jinolabor/jinolabor.github.io 의 `jino-nav.js`). 포장본을 다시 만들 때 지우지 않는다(넣는 코드: 근로계약서 원본 저장소 `tools/sso.py` 의 `nav(html)`).
