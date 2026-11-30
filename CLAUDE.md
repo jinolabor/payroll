@@ -24,6 +24,10 @@
 
 `.github/workflows/guard-login.yml` 이 올라온 `index.html` 을 검사해, 포장본이 아니면 직전 포장본으로 자동 복구한다. 이 장치를 끄거나 우회하지 않는다.
 
+## 공용 로그인 (TEAM JINO 첫 화면과 함께)
+
+로그인 포장본의 로그인 화면 스크립트에 `const PK='jinoPortal'` 부분(jpGet·jpSet·jpOff)과 「공용 로그인이 있으면 비밀번호 없이 엶」 부분이 있다. 한 곳(첫 화면 https://jinolabor.github.io/ 또는 다른 TEAM JINO 프로그램)에서 로그인하면 12시간 동안 비밀번호 없이 열린다. 포장본을 다시 만들 때 이 부분을 지우지 않는다. 열쇠 파일에 내 줄이 없으면 `jpOff()` 로 지운다(퇴사자 차단).
+
 ## 용어
 
 사무소 구성원은 '직원'이 아니라 'TEAM JINO'(구성원)로 쓴다.
